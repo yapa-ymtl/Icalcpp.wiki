@@ -1,0 +1,1 @@
+* **Content Lines:** iCalendar objects are organised into individual lines of text called content lines, delimited by CRLF. Long lines should be folded, and your library will need to handle both folded and unfolded lines. The syntax for a content line is name *(";" param ) ":" value CRLF.
